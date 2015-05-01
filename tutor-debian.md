@@ -47,7 +47,7 @@ sedikit copas dari [sini](https://blog.jualssh.com/2013/04/debian-tutorial-insta
 ```
 apt-get install nginx php5 php5-fpm php5-cli php5-mysql
 ```
-setelah selesai ganti config nginx + fpm-php
+setelah selesai ganti config nginx + fpm-php nya, jalankan perintahnya.
 ```
 rm /etc/nginx/sites-enabled/default
 rm /etc/nginx/sites-available/default
