@@ -124,3 +124,10 @@ setelah selesai tinggal hapus folder `installation/`
 ```
 rm -R /home/vps/public_html/installation
 ```
+
+**Important** lock config.ini & route.ini
+```
+chmod 600 /home/vps/public_html/config
+chmod 600 /home/vps/public_html/config/config.ini
+chmod 600 /home/vps/public_html/config/route.ini
+```
