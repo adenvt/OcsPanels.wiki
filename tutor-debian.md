@@ -45,7 +45,7 @@ chmod -R 755 /var/lib/mysql/
 sedikit copas dari [sini](https://blog.jualssh.com/2013/04/debian-tutorial-install-nginxphp-fpm-di-port-81/)
 
 ```
-apt-get install nginx php5 php5-fpm php5-cli php5-mysql
+apt-get install nginx php5 php5-fpm php5-cli php5-mysql php5-mcrypt
 ```
 setelah selesai ganti config nginx + fpm-php nya, jalankan perintahnya.
 ```
